@@ -14,7 +14,7 @@
 - **Affordability Dashboard** 
 - **Data Governance at Scale** 
 - **Research & Publishing**
--  **Virginia Substance Use Disorder Analytics (SUDA) **
+-  **Virginia Substance Use Disorder Analytics (SUDA)**
 
 ---
 
