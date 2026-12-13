@@ -10,7 +10,8 @@
 
 ## 🚀 What I'm Working On
 
-- **AI-powered open data discovery** 
+- **AI-powered open data discovery**
+-  **MCP and Procurement**
 - **Affordability Dashboard** 
 - **Data Governance at Scale** 
 - **Research & Publishing**
